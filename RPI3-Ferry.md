@@ -1,6 +1,7 @@
 ### Download and flash image
 
  * NOTE: assumes 64GB SD card.
+ * RPI3 raspbian default user: `pi` and password `raspberry`
  * IBP Depot is configured to use 32G
 
 ```

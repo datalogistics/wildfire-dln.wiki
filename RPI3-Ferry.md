@@ -17,8 +17,9 @@ xzcat wdln_rpi3_ferry.img.xz | sudo dd of=</dev/sdX> bs=64k
    * WPA2 password: `raspberry`
 
  * IBP Server starts automatically
-   * use [libdlt](https://github.com/datalogistics/libdlt) or [dlt-java-client](https://github.com/datalogistics/dlt-java-client) to make use of the depot directly
-   * Depot is configured to use 32G max of the SD flash storage
+   * Use [libdlt](https://github.com/datalogistics/libdlt) or [dlt-java-client](https://github.com/datalogistics/dlt-java-client) to make use of the depot directly
+   * The depot is configured to use 32G max of the SD flash storage
+   * The max data preservation duration in the config is currently 30 days
 
  * A MapServer is installed and enabled by default
    * `http://wdln-ferry-00/maps` is the target URL

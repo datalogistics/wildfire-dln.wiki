@@ -13,7 +13,7 @@ xzcat wdln_rpi3_ferry.img.xz | sudo dd of=</dev/sdX> bs=64k
  * eth0 (wired ethernet) is configured to DHCP an address
  * wlan0 is configured using hostapd and broadcasts `WDLN` SSID
    * The wifi subnet is `192.168.7.0/24`
-   * The ferry is reachable at 192.168.7.1 or `wdln-ferry-00`
+   * The ferry is reachable at `192.168.7.1` or `wdln-ferry-00`
 
  * IBP Server starts automatically
    * use [libdlt](https://github.com/datalogistics/libdlt) or [dlt-java-client](https://github.com/datalogistics/dlt-java-client) to make use of the depot directly

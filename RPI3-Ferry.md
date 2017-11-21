@@ -1,0 +1,31 @@
+### Download and flash image
+
+ * NOTE: assumes 64GB SD card.
+ * IBP Depot is configured to use 32G
+
+```
+wget http://kanar.open.sice.indiana.edu/images/wdln_rpi3_ferry.img.xz
+xzcat wdln_rpi3_ferry.img.xz | sudo dd of=</dev/sdX> bs=64k
+```
+
+### Default configuration
+
+ * eth0 (wired ethernet) is configured to DHCP an address
+ * wlan0 is configured using hostapd and broadcasts `WDLN` SSID
+   * The wifi subnet is `192.168.7.0/24`
+   * The ferry is reachable at 192.168.7.1 or `wdln-ferry-00`
+
+ * IBP Server starts automatically
+   * use [libdlt](https://github.com/datalogistics/libdlt) or [dlt-java-client](https://github.com/datalogistics/dlt-java-client) to make use of the depot directly
+
+ * A MapServer is installed and enabled by default
+   * `http://wdln-ferry-00/maps` is the target URL
+   * No content is configured or exposed via MapServer
+
+ * A web directory mirrors the available IBP Server data
+   * `http://wdln-ferry-00/web`
+
+ * A UNIS instance tracks the metadata of the files stored on the image
+   * `http://wdln-ferry-00:9000/exnodes?fields=name,size,selfRef`
+
+

@@ -5,7 +5,7 @@
 
 ```
 wget http://kanar.open.sice.indiana.edu/images/wdln_rpi3_ferry.img.xz
-xzcat wdln_rpi3_ferry.img.xz | sudo dd of=</dev/sdX> bs=64k
+xzcat wdln_rpi3_ferry.img.xz | sudo dd of=</dev/XXX> bs=64k
 ```
 
 ### Default configuration

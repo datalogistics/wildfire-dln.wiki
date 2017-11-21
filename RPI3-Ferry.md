@@ -2,7 +2,6 @@
 
  * NOTE: assumes 64GB SD card.
  * RPI3 raspbian default user: `pi` and password `raspberry`
- * IBP Depot is configured to use 32G
 
 ```
 wget http://kanar.open.sice.indiana.edu/images/wdln_rpi3_ferry.img.xz
@@ -19,6 +18,7 @@ xzcat wdln_rpi3_ferry.img.xz | sudo dd of=</dev/sdX> bs=64k
 
  * IBP Server starts automatically
    * use [libdlt](https://github.com/datalogistics/libdlt) or [dlt-java-client](https://github.com/datalogistics/dlt-java-client) to make use of the depot directly
+   * Depot is configured to use 32G max of the SD flash storage
 
  * A MapServer is installed and enabled by default
    * `http://wdln-ferry-00/maps` is the target URL
